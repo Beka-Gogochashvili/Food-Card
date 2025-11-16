@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-family: Open Sans, sans-serif;
+}
+
+/* Main Container */
+.main_container {
+  width: 100%;
+  max-width: 1920px;
+  height: 100vh;
+  max-height: 1080px;
+  border: 16px solid #d8d8d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Food card with Grid */
+.food_card {
+  width: 100%;
+  max-width: 1160px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Food card items */
+.food_card_item {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+/* Relative Image Headers */
+.pizza_img_header,
+.tortellini_img_header,
+.strawberry_image_header {
+  position: relative;
+  width: 100%;
+}
+
+/* Info icon */
+.info_icon {
+  position: absolute;
+  right: 7px;
+  top: 7px;
+}
+
+/* Info icon hover */
+.info_icon:hover {
+  cursor: pointer;
+}
+
+/* Content */
+.information_box {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+/* Title */
+.food_name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title_text {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 25px;
+  letter-spacing: 1%;
+  color: #081f32;
+}
+
+/* description */
+.food_describe_text {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  color: #6e798c;
+  margin-top: 24px;
+}
+
+/* Conditions */
+.conditions {
+  display: flex;
+  justify-content: space-between;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  color: #a5adbb;
+  margin-top: 24px;
+}
+
+/* Order box */
+.order {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+/* Price tag */
+.price_tag {
+  display: flex;
+  align-items: center;
+}
+
+.discounted_price {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  color: #081f32;
+}
+
+.starting_price {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  text-decoration: line-through;
+  color: #f8593b;
+  margin-left: 8px;
+}
+
+/* Button */
+.btn {
+  width: 114px;
+  height: 44px;
+  background-color: #2ecc71;
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 25px;
+  letter-spacing: 18%;
+  color: #ffffff;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+}
+
+.btn:hover {
+  background-color: #0a813c;
+}
+
+/* tortellini_container image border*/
+.tortellini_img_header img:first-child {
+  border-radius: 16px 16px 0 0;
+}
